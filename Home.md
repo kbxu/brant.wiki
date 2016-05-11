@@ -6,4 +6,4 @@ A simplified and universal user-interface was designed to facilitate the input o
 
 For detailed usage of brant, please keep an eye of recent updates on this page.
 
-For any bugs and suggestions, you are welcome to leave message here.
+For any bugs and suggestions, you are welcome to leave messages here.
